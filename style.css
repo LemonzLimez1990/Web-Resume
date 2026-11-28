@@ -733,10 +733,12 @@ button, a {
         justify-content: flex-start;
     }
 
-    .monogram {
-        width: 125px;
-        height: 125px;
-    }
+.monogram {
+    width: 180px;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 50%;
+}
 
     .monogram strong {
         font-size: 43px;
@@ -753,12 +755,13 @@ button, a {
     .section {
         padding: 38px 6%;
     }
-   .monogram img {
-    width: 100%;
-    height: 100%;
+.monogram img {
+    width: 180px;
+    height: 180px;
     object-fit: cover;
-    border-radius: inherit;
-   }
+    border-radius: 50%;
+}
+   
 
 }
 
