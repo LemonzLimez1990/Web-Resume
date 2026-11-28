@@ -1,104 +1,124 @@
-    color: #d6efc6;
+
+/* =========================
+   GOOGLE FONTS
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Amaranth:wght@400;700&family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap');
+
+
+/* =========================
+   COLOR VARIABLES
+========================= */
+
+:root {
+    --bg: #f8faef;
+    --surface: #ffffff;
+
+    --ink: #243b2d;
+    --muted: #68766a;
+
+    --green: #315b43;
+    --green2: #477b55;
+
+    --pale: #def4c9;
+    --yellow: #fff3bd;
+
+    --line: #e4eadc;
 }
 
-.contact-box p {
-    font-size: 13px;
 
-    margin: 12px 0;
+/* =========================
+   DARK MODE COLORS
+========================= */
 
-    color: #e1eddf;
+.portfolio.dark {
+    --bg: #17251d;
+    --surface: #22342a;
+
+    --ink: #eff7eb;
+    --muted: #b5c5b6;
+
+    --green: #a6d68d;
+    --green2: #b9e69f;
+
+    --pale: #304b36;
+    --yellow: #554b2d;
+
+    --line: #3b5140;
 }
 
-.contact-box a {
-    color: white;
 
-    text-decoration: none;
+/* =========================
+   GENERAL SETTINGS
+========================= */
 
-    font-weight: 800;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    scroll-behavior: smooth;
 }
 
-.contact-box a:hover {
-    text-decoration: underline;
+body {
+    font-family: 'Nunito Sans', sans-serif;
+
+    background: var(--bg);
+    color: var(--ink);
 }
 
-.contact-box .secondary-btn {
+h1, h2, h3, .brand {
+    font-family: 'Amaranth', sans-serif;
+}
+
+p {
+    line-height: 1.8;
+}
+
+button, a {
     cursor: pointer;
 }
 
-#copyMessage {
-    font-size: 11px;
-    margin-left: 8px;
-    color: #e1eddf;
+.portfolio {
+    background: var(--bg);
+    color: var(--ink);
+
+    min-height: 100vh;
+
+    transition: background 0.3s, color 0.3s;
 }
 
 
 /* =========================
-   FOOTER
+   NAVIGATION
 ========================= */
 
-.footer {
-    padding: 23px;
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 
-    text-align: center;
+    gap: 15px;
 
-    color: var(--muted);
+    padding: 18px 7%;
 
-    font-size: 11px;
+    background: var(--surface);
+
+    border-bottom: 1px solid var(--line);
+
+    position: sticky;
+    top: 0;
+
+    z-index: 100;
 }
 
+.brand {
+    font-size: 25px;
+    font-weight: bold;
 
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
+    color: var(--green);
 
-@media (max-width: 850px) {
-
-    .navbar {
-        flex-wrap: wrap;
-    }
-
-    .nav-links {
-        order: 3;
-
-        width: 100%;
-
-        overflow-x: auto;
-
-        padding: 8px 0;
-    }
-
-    .nav-links a {
-        white-space: nowrap;
-    }
-
-}
-
-@media (max-width: 600px) {
-
-    .hero {
-        grid-template-columns: 1fr;
-
-        padding: 45px 7%;
-    }
-
-    .monogram {
-        width: 180px;
-        height: 180px;
-    }
-
-    .hero h1 {
-        font-size: 45px;
-    }
-
-    .grid {
-        grid-template-columns: 1fr;
-    }
-
-    .section {
-        padding: 38px 6%;
-    }
-   
-
+    text-decoration: none;
 }
 
 /* FORCE PROFILE PICTURE SIZE */
@@ -143,3 +163,8 @@
         max-height: 120px !important;
     }
 }
+.brand span {
+    color: var(--green2);
+}
+
+.nav-links {
